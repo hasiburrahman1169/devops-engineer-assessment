@@ -1,7 +1,6 @@
 import json
 import logging
 import os
-import signal
 import sys
 import time
 from contextlib import asynccontextmanager
@@ -10,7 +9,6 @@ from typing import Any
 from fastapi import FastAPI, Request, Response
 from prometheus_client import CONTENT_TYPE_LATEST, Counter, Histogram, generate_latest
 from starlette.middleware.base import BaseHTTPMiddleware
-
 
 APP_VERSION = os.getenv("APP_VERSION", "1.0.0")
 PORT = int(os.getenv("PORT", "8080"))
