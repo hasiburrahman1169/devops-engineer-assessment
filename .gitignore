@@ -6,3 +6,9 @@ __pycache__/
 .env.*
 !.env.example
 health_log.txt
+
+# Development and test artifacts
+.ruff_cache/
+.coverage
+htmlcov/
+project-files.txt
