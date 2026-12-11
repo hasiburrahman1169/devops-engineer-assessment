@@ -10,6 +10,7 @@
 ## Implementation status
 
 ### Completed
+- Terraform configuration authored, formatted, validated, and successfully planned; committed to GitHub.
 - AWS EC2 provisioning and API deployment.
 - Docker image build and container deployment.
 - API health, `/docs`, and `/metrics` endpoint testing.
@@ -18,7 +19,7 @@
 - YAML syntax validation completed.
 
 ### Not yet implemented or verified
-- Terraform infrastructure as code.
+- Terraform AWS apply/runtime verification, S3 remote state with locking, CloudWatch log retention, and automatic application container startup.
 - Kubernetes cluster deployment and runtime validation.
 - Full observability stack.
 - Linux health automation runtime testing.
