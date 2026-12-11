@@ -1,4 +1,4 @@
-﻿.venv/
+.venv/
 __pycache__/
 *.py[cod]
 .pytest_cache/
@@ -12,3 +12,12 @@ health_log.txt
 .coverage
 htmlcov/
 project-files.txt
+
+# Terraform files
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+!*.tfvars.example
+*.tfplan
+terraform/ssh_allowed_cidr.txt
